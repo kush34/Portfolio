@@ -218,6 +218,16 @@ const education = [
 ];
 const blogs: blog[] = [
   {
+    title: "Understand RAG under 10mins | Retrieval Augmented Generation",
+    content:
+      "A simple explanation of RAG, vector embeddings, and retrieval using my own local implementation with Python, Ollama, and ChromaDB.",
+    time: "24 November 2026",
+    link: "/blog/rag",
+    slug: "/blog/rag",
+    image:
+      "https://tcxxzqgxgownlojf.public.blob.vercel-storage.com/Blog/RAG%201.png",
+  },
+  {
     title: "My First Interview Experience",
     content: "My Interview experience at a firm in Mumbai",
     time: "04 March 2026",
