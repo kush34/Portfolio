@@ -116,8 +116,10 @@
 -------------------------------- */
 @layer base {
   body {
+    --body-padding: 0px;
     background-color: var(--background);
     color: var(--text);
+    padding: var(--body-padding);
     @apply bg-background text-foreground;
   }
 
@@ -173,10 +175,14 @@
     z-index: 10;
   }
 
-  /* GitHub activity: the calendar SVG is fixed-width (844px) — make it fluid
-     so it fits any viewport instead of clipping/overflowing on phones */
-  .github-cal svg {
+  .github-cal > .react-activity-calendar {
+    min-width: 100%;
+  }
+
+  /* Keep the graph legible on phones using the calendar's own scroll area. */
+  .github-cal .react-activity-calendar__calendar {
     width: 100%;
+    min-width: 40rem;
     height: auto;
   }
 
@@ -195,9 +201,6 @@
     margin: 36px 0;
   }
 
-  .navbarFloat {
-    padding: 5px 0;
-  }
 }
 
 /* -------------------------------
@@ -290,13 +293,13 @@
 -------------------------------- */
 @media (max-width: 1024px) {
   body {
-    padding: 20px;
+    --body-padding: 20px;
   }
 }
 
 @media (max-width: 768px) {
   body {
-    padding: 5px;
+    --body-padding: 5px;
   }
 }
 

@@ -82,23 +82,23 @@ function Count({ value, className }: { value: number; className?: string }) {
 
 export default function LeetCodeCard({}: Props) {
   return (
-    <Card className="w-full max-w-md">
+    <Card className="w-full min-w-0">
       <CardHeader className="pb-2">
         <CardTitle>LeetCode</CardTitle>
         <CardDescription>Problem Solving Progress</CardDescription>
       </CardHeader>
 
       <CardContent className="flex flex-col items-center gap-8">
-        <div className="relative">
+        <div className="relative w-full max-w-[260px]">
           <ChartContainer
             id="leetcode-progress"
             config={chartConfig}
-            className="mx-auto aspect-square h-[260px]"
+            className="aspect-square w-full"
           >
             <RadialBarChart
               data={chartData}
-              innerRadius={70}
-              outerRadius={120}
+              innerRadius="54%"
+              outerRadius="92%"
               startAngle={90}
               endAngle={-270}
             >

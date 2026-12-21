@@ -47,6 +47,7 @@ const projects: project[] = [
     liveLink: "https://open-logistics.vercel.app/",
     npmPackage: "open-logistics",
     altImage: "project9-Open Logistics Library",
+    detailsLink: "/projects/open-logistics",
     image: `${process.env.NEXT_PUBLIC_IMAGE9}`,
   },
   {
@@ -56,6 +57,7 @@ const projects: project[] = [
     description:
       "Suchale is a real-time messaging app similar to WhatsApp, allowing users to chat instantly, share media, and stay connected through secure, low-latency communication. It supports one-on-one and group conversations with real-time updates powered by Socket.IO.",
     gitlink: "https://github.com/kush34/Suchale",
+    detailsLink: "/projects/suchale",
     image: `${process.env.NEXT_PUBLIC_IMAGE1}`,
     liveLink: "https://suchale.vercel.app/",
     altImage: "project1-Chat Application Image",
@@ -66,6 +68,7 @@ const projects: project[] = [
     techstack: ["React", "Nodejs", "TailwindCSS", "Firebase", "Socket.IO"],
     description:
       "Dr.Writer is an online document editor that allows users to create, edit, and collaborate on documents in real-time. It provides a smooth and responsive editing experience. Users can access their documents from anywhere, making it a great tool for remote work and team collaboration.",
+    detailsLink: "/projects/dr-writer",
     image: `${process.env.NEXT_PUBLIC_IMAGE2}`,
     gitlink: "https://github.com/kush34/Dr.Writer",
     liveLink: "https://dr-writer.vercel.app/",
@@ -84,6 +87,7 @@ const projects: project[] = [
     ],
     description:
       "A full-stack AI agent with real-time guardrails enforcement. Features a live policy dashboard to block tools, require human approval, and validate inputs — all without restarting the agent. Built with MCP protocol support for dynamic tool discovery across multiple servers, including a custom MCP server with CRUD tools.",
+    detailsLink: "/projects/guarded-ai-agent",
     image: `${process.env.NEXT_PUBLIC_IMAGE7}`,
     altImage: "Guarded AI Agent with MCP Support and Policy Dashboard",
   },
@@ -93,6 +97,7 @@ const projects: project[] = [
     techstack: ["TypeScript", "VS Code API", "JavaScript"],
     description:
       "Woop is a VS Code extension that lets you launch, switch, and run projects directly from the status bar. Features auto-detection of dev commands across Node, Python, Go, Rust, Docker and more, with live state indicators and one-click stop/restart.",
+    detailsLink: "/projects/woop",
     image: `${process.env.NEXT_PUBLIC_IMAGE8}`,
     gitlink: "https://github.com/kush34/Woop",
     liveLink:
@@ -107,6 +112,7 @@ const projects: project[] = [
     description:
       "Meet is a video calling app that lets users connect through high-quality video and audio. Users can create and join video calls making it ideal for remote meetings, online classes, and virtual gatherings.",
     gitlink: "https://github.com/kush34/video-p2p",
+    detailsLink: "/projects/meet",
     image: `${process.env.NEXT_PUBLIC_IMAGE3}`,
     liveLink: "https://video-p2p-one.vercel.app/",
     altImage: "project3-Video p2p web app",
@@ -117,6 +123,7 @@ const projects: project[] = [
     techstack: ["React Native", "Supabase", "TailwindCSS"],
     description:
       "It's a beta-stage trading app that enables users to log in, manage funds, monitor market prices, and handle their trading activities—all in a simple, professional interface.",
+    detailsLink: "/projects/falcon-trading",
     image: `${process.env.NEXT_PUBLIC_IMAGE4}`,
     altImage: "project4-Paper Trading mobile app",
   },
@@ -126,6 +133,7 @@ const projects: project[] = [
     techstack: ["React", "Nodejs", "TailwindCSS", "FirebaseAuth"],
     description:
       "Ecom is a fully functional e-commerce web application that includes both frontend and backend stacks, designed to showcase and handle typical online store workflows.",
+    detailsLink: "/projects/ecom",
     image: `${process.env.NEXT_PUBLIC_IMAGE5}`,
     gitlink: "https://github.com/kush34/ecom",
     liveLink: "https://ecom-eight-beta.vercel.app/",
@@ -137,6 +145,7 @@ const projects: project[] = [
     techstack: ["React", "Nodejs", "TailwindCSS", "FirebaseAuth"],
     description:
       "KhataChopdi is a simple and efficient expense tracker designed to help users manage their finances with ease. It allows users to log income and expenses, categorize transactions, and view spending insights.",
+    detailsLink: "/projects/khatachopdi",
     image: `${process.env.NEXT_PUBLIC_IMAGE6}`,
     gitlink: "https://github.com/kush34/WiseMon",
     liveLink: "https://wise-mon.vercel.app/",
@@ -182,8 +191,8 @@ const companies: company[] = [
       { icon: TbWebhook, label: "Webhooks" },
     ],
     link: "https://axentraos.com/",
-    img_bg: "dark:invert dark:brightness-0",
-    imageLink: `${process.env.NEXT_PUBLIC_COMP2_IMG}`,
+    img_bg: "brightness-0 dark:brightness-100",
+    imageLink: "/axentra-logo.png",
     altImage: "AxentraOS company logo",
   },
   {
@@ -203,7 +212,7 @@ const companies: company[] = [
       { icon: SiPrisma, label: "Prisma" },
     ],
     link: "https://www.ipexlogistics.com/",
-    imageLink: `${process.env.NEXT_PUBLIC_COMP_IMG}`,
+    imageLink: "/ipex-logo.png",
     altImage: "Ipex Logistics company logo",
   },
 ];

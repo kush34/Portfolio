@@ -96,12 +96,11 @@ const App = () => {
       <div className="min-h-screen w-full relative ">
         {/* Cloudflare-style background pattern (remove or toggle anytime) */}
         <BackgroundPattern />
-        <div className="flex flex-col items-center justify-center min-h-screen px-4 ">
+        <div className="flex flex-col items-center justify-center min-h-screen px-4 sm:px-6">
           <Analytics />
 
           <div className="w-full max-w-5xl mx-auto flex flex-col gap-section py-section main">
-            <FadeSection
-            >
+            <FadeSection>
               <Profile toggleTheme={changeTheme} toggleModel={() => setShowShortcuts(true)} />
             </FadeSection>
             {showShortcuts && <ShortcutModal onClose={() => setShowShortcuts(false)} />}
@@ -123,7 +122,6 @@ const App = () => {
               {projects.slice(0, visibleCount).map((p) => (
                 <ProjectCard key={p.id} {...p} />
               ))}
-
             </section>
             {visibleCount < projects.length && (
               <div className="flex justify-center mt-6 px-4">
@@ -156,7 +154,7 @@ const App = () => {
             <FadeSection
              className="z-10 flex flex-col gap-row items-center justify-center py-10 rounded-2xl">
               <h2 className="section-title">Blogs</h2>
-              <div className="grid grid-cols-1 xl:grid-cols-2 gap-card">
+              <div className="grid w-full grid-cols-1 gap-card md:grid-cols-2">
                 {blogs.map((blog, index) =>
                   <BlogCard key={index} {...blog} />
                 )}
@@ -165,16 +163,16 @@ const App = () => {
             <FadeSection
               className="z-10 flex flex-col gap-row items-center justify-center md:py-10 rounded-2xl">
               <h2 className="section-title">Leetcode Grind</h2>
-              <div className="flex flex-col md:flex-row items-center md:items-start gap-row w-full justify-center">
+              <div className="grid w-full grid-cols-1 gap-card md:grid-cols-2">
                 <LeetCodeStats username="kush_34" />
-                <div className="flex flex-col gap-4 w-full md:max-w-sm px-4 md:px-0 mt-4">
+                <div className="grid min-w-0 gap-card md:auto-rows-fr">
                   {education.map((e) => (
                     <a
                       key={e.name}
                       href={e.link}
                       target="_blank"
                       rel="noopener noreferrer"
-                      className="flex items-center gap-4 rounded-xl border border-border px-5 py-4 hover:shadow hover:-translate-y-0.5 transition-all"
+                      className="flex min-w-0 items-center gap-3 rounded-xl border border-border px-4 py-4 transition-all hover:-translate-y-0.5 hover:shadow sm:gap-4 sm:px-5"
                     >
                       <div className="flex h-14 w-14 shrink-0 items-center justify-center rounded-lg bg-secondary">
                         <img
@@ -183,13 +181,13 @@ const App = () => {
                           className={`h-full w-full object-contain p-2 ${e.img_bg ?? ""}`}
                         />
                       </div>
-                      <div className="min-w-0">
-                        <p className="font-semibold truncate">{e.name}</p>
-                        <p className="text-sm text-muted-foreground">{e.position}</p>
+                      <div className="flex min-w-0 flex-1 flex-wrap items-center justify-between gap-x-4 gap-y-1">
+                        <div>
+                          <p className="font-semibold">{e.name}</p>
+                          <p className="text-sm text-muted-foreground">{e.position}</p>
+                        </div>
+                        <span className="text-sm text-muted-foreground">{e.time}</span>
                       </div>
-                      <span className="ml-auto shrink-0 text-sm text-muted-foreground">
-                        {e.time}
-                      </span>
                     </a>
                   ))}
                 </div>
@@ -197,8 +195,8 @@ const App = () => {
             </FadeSection>
             <FadeSection
               className="w-full z-10 flex flex-col gap-row items-center justify-center md:py-10 rounded-2xl">
-              <h2 className="section-title">Github Activity</h2>
-              <div className="w-full github-cal">
+              <h2 className="section-title">GitHub Activity</h2>
+              <div className="github-cal w-full min-w-0">
                 <GitHubCalendar
                   key={theme}
                   username="kush34"

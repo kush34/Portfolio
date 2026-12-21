@@ -1,8 +1,6 @@
 import Link from "next/link";
-import { Suspense } from "react";
-import { ArrowUpRight } from "lucide-react";
+import ProjectDownloads from "@/components/ProjectDownloads";
 import { projects } from "@/constants/data";
-import CliDownloads from "./CliDownloads";
 import CliMockup from "./CliMockup";
 
 const eniloop = projects.find((project) => project.detailsLink === "/projects/eniloop")!;
@@ -36,17 +34,7 @@ export default function EniloopPage() {
             <p>Next.js · TypeScript · PostgreSQL</p>
             <p>E2B · GitHub App · Superlinked SIE</p>
           </div>
-          <section className="space-y-3 border-t border-border pt-5" aria-labelledby="cli-downloads-title">
-            <div className="flex items-center justify-between gap-3">
-              <h2 id="cli-downloads-title" className="font-semibold text-foreground">CLI downloads</h2>
-              <a href="https://www.npmjs.com/package/eniloop" className="inline-flex items-center gap-1 text-xs hover:text-foreground">
-                npm <ArrowUpRight size={12} aria-hidden="true" />
-              </a>
-            </div>
-            <Suspense fallback={<p className="text-xs">Loading download history…</p>}>
-              <CliDownloads />
-            </Suspense>
-          </section>
+          <ProjectDownloads name="eniloop" title="CLI downloads" />
         </aside>
         <div className="space-y-10 leading-relaxed text-muted-foreground">
           <section><h2 className="mb-3 text-2xl font-semibold text-foreground">The idea</h2><p>Eniloop brings coding agents and repeatable workflows into one workspace. A user can start with a task or GitHub issue, follow the agent’s progress, and review the resulting changes or pull request.</p></section>
