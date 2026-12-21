@@ -119,7 +119,7 @@ const App = () => {
               )}
             </FadeSection>
               <span className="text-xs text-muted-foreground">try alt+w 👀</span>
-            <section className="grid grid-cols-1 md:grid-cols-2 gap-card focus-dim">
+            <section id="projects" className="grid grid-cols-1 md:grid-cols-2 gap-card focus-dim">
               {projects.slice(0, visibleCount).map((p) => (
                 <ProjectCard key={p.id} {...p} />
               ))}

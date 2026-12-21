@@ -26,6 +26,18 @@ import { DiReact } from "react-icons/di";
 
 const projects: project[] = [
   {
+    id: 10,
+    title: "Eniloop | AI Coding Workflows",
+    description: "Turn a GitHub issue into a reviewable code change with coding agents, workflows, and live execution history.",
+    techstack: ["Next.js", "TypeScript", "PostgreSQL", "E2B"],
+    image: "https://tcxxzqgxgownlojf.public.blob.vercel-storage.com/Eniloop/workspace.webp",
+    altImage: "Eniloop workspace showing the coding task composer",
+    gitlink: "https://github.com/kush34/Eniloop",
+    liveLink: "https://eniloop.vercel.app/",
+    npmPackage: "eniloop",
+    detailsLink: "/projects/eniloop",
+  },
+  {
     id: 9,
     description:
       "Open Logistics is an open-source logistics integration library that provides a unified interface for shipping providers such as Shiprocket, Delhivery, and iThink Logistics.",

@@ -67,7 +67,7 @@ export default function DownloadsBadge({
       aria-label={
         source === "vscode"
           ? `Lifetime downloads for ${name} on the VS Code Marketplace`
-          : `Lifetime downloads for ${name} across npm, PyPI and crates.io`
+          : `Lifetime downloads for ${name}`
       }
       className="badge-shimmer absolute right-3 top-3 z-10 flex items-center gap-1.5 overflow-hidden rounded-full bg-gradient-to-r from-amber-400 via-yellow-300 to-amber-500 px-3 py-1.5 text-sm font-bold text-zinc-900"
     >

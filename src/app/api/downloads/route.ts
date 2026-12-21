@@ -88,7 +88,14 @@ export async function GET(request: NextRequest) {
     }
   }
 
-  const alt = REGISTRIES[name] ?? { pypi: name, crates: name };
+  const alt = REGISTRIES[name];
+  if (!alt) {
+    try {
+      return NextResponse.json({ total: await npmDownloads(name) });
+    } catch {
+      return NextResponse.json({ error: "npm unreachable" }, { status: 502 });
+    }
+  }
 
   const results = await Promise.allSettled([
     npmDownloads(name),

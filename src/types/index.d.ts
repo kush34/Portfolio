@@ -8,6 +8,7 @@ export interface project {
   gitlink?: string;
   image: string;
   liveLink?: string;
+  detailsLink?: string;
   altImage: string;
   npmPackage?: string;
   vsCodeExtension?: string;

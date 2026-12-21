@@ -1,7 +1,8 @@
 "use client";
 
 import { motion } from "framer-motion";
-import { ExternalLink } from "lucide-react";
+import { ArrowRight, ExternalLink } from "lucide-react";
+import Link from "next/link";
 
 import { project } from "@/types";
 
@@ -64,7 +65,18 @@ const ProjectCard = (project: project) => {
       </div>
 
       <CardContent className="space-y-3">
-        <h3 className="text-xl font-semibold">{project.title}</h3>
+        <h3 className="text-xl font-semibold">
+          {project.detailsLink ? (
+            <Link
+              href={project.detailsLink}
+              aria-label={`${project.title} case study`}
+              className="inline-flex items-center gap-2 hover:underline underline-offset-4"
+            >
+              {project.title}
+              <ArrowRight aria-hidden="true" className="size-4 shrink-0 text-muted-foreground" />
+            </Link>
+          ) : project.title}
+        </h3>
 
         <p className="text-sm text-muted-foreground line-clamp-3">
           {project.description}
