@@ -38,7 +38,20 @@ export default function EniloopPage() {
         </aside>
         <div className="space-y-10 leading-relaxed text-muted-foreground">
           <section><h2 className="mb-3 text-2xl font-semibold text-foreground">The idea</h2><p>Eniloop brings coding agents and repeatable workflows into one workspace. A user can start with a task or GitHub issue, follow the agent’s progress, and review the resulting changes or pull request.</p></section>
-          <section><h2 className="mb-3 text-2xl font-semibold text-foreground">How it works</h2><p>A connected GitHub repository gives the agent context. Superlinked SIE ranks relevant files and provides model inference; Eniloop manages the agent loop, tools, permissions, and run state. Web runs execute commands in an E2B sandbox. Loops combine agent steps with checks, approvals, and pull request steps.</p></section>
+          <section>
+            <h2 className="mb-3 text-2xl font-semibold text-foreground">How it works</h2>
+            <p>A connected GitHub repository gives the agent context. Superlinked SIE ranks relevant files and provides model inference; Eniloop manages the agent loop, tools, permissions, and run state. Web runs execute commands in an E2B sandbox. Loops combine agent steps with checks, approvals, and pull request steps.</p>
+            <figure className="mt-6">
+              <picture className="block">
+                <source media="(max-width: 639px)" srcSet="/Eniloop/how-eniloop-works-portrait.png" width={2400} height={3000} />
+                <img src="/Eniloop/how-eniloop-works.png" alt="Diagram of how Eniloop connects a GitHub repository, agent, tools, sandbox, and workflows to produce reviewable code changes" width={3200} height={2400} loading="lazy" className="h-auto w-full rounded-xl border border-border" />
+              </picture>
+              <figcaption className="mt-3 text-sm text-muted-foreground">
+                <a href="/Eniloop/how-eniloop-works-portrait.png" target="_blank" rel="noopener noreferrer" className="underline underline-offset-4 sm:hidden">View full-size diagram ↗</a>
+                <a href="/Eniloop/how-eniloop-works.png" target="_blank" rel="noopener noreferrer" className="hidden underline underline-offset-4 sm:inline">View full-size diagram ↗</a>
+              </figcaption>
+            </figure>
+          </section>
           <section><h2 className="mb-3 text-2xl font-semibold text-foreground">The challenges</h2><p>Making agent work reviewable meant exposing progress and diffs instead of hiding execution. Command permissions also needed to fit different levels of trust: plan mode avoids execution, while supervised mode asks for approval. Finding useful context in a repository required ranking files before the agent inspects them.</p></section>
           <section><h2 className="mb-3 text-2xl font-semibold text-foreground">The result</h2><p>A workspace for turning tasks into reviewable changes, with a CLI for working locally and an execution history for following the work.</p></section>
         </div>
