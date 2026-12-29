@@ -35,6 +35,7 @@ const projects: project[] = [
     gitlink: "https://github.com/kush34/Eniloop",
     liveLink: "https://eniloop.vercel.app/",
     npmPackage: "eniloop",
+    award: { label: "5th", href: "/Eniloop/infer-a-thon-mentoring-certificate.pdf" },
     detailsLink: "/projects/eniloop",
   },
   {

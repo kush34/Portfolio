@@ -6,6 +6,7 @@ import Link from "next/link";
 
 import { project } from "@/types";
 
+import AwardBadge from "@/components/AwardBadge";
 import DownloadsBadge from "@/components/DownloadsBadge";
 
 import { Card, CardContent } from "@/components/ui/card";
@@ -31,13 +32,14 @@ const ProjectCard = (project: project) => {
           className="aspect-video w-full object-cover transition-transform duration-300 group-hover:scale-105"
         />
 
+        {project.award && <AwardBadge {...project.award} />}
         {project.npmPackage && <DownloadsBadge name={project.npmPackage} />}
         {project.vsCodeExtension && (
           <DownloadsBadge name={project.vsCodeExtension} source="vscode" />
         )}
 
         {(project.liveLink || project.gitlink) && (
-          <div className="absolute bottom-3 right-3 z-10 flex gap-2">
+          <div className="absolute bottom-4 right-4 z-10 flex gap-2">
             {project.liveLink && (
               <a
                 href={project.liveLink}

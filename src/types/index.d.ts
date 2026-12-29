@@ -12,6 +12,7 @@ export interface project {
   altImage: string;
   npmPackage?: string;
   vsCodeExtension?: string;
+  award?: { label: string; href: string };
 }
 
 export interface company {

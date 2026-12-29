@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { Award, ArrowUpRight } from "lucide-react";
 import ProjectDownloads from "@/components/ProjectDownloads";
 import { projects } from "@/constants/data";
 import CliMockup from "./CliMockup";
@@ -35,6 +36,23 @@ export default function EniloopPage() {
             <p>E2B · GitHub App · Superlinked SIE</p>
           </div>
           <ProjectDownloads name="eniloop" title="CLI downloads" />
+          <section className="space-y-3 border-t border-border pt-5" aria-labelledby="eniloop-award">
+            <div className="flex items-center justify-between gap-3">
+              <h2 id="eniloop-award" className="font-semibold text-foreground">Recognition</h2>
+              <a href={eniloop.award!.href} target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-1 text-xs hover:text-foreground">
+                Certificate <ArrowUpRight size={12} aria-hidden="true" />
+              </a>
+            </div>
+            <div className="flex items-center gap-3">
+              <span className="flex size-11 shrink-0 items-center justify-center rounded-full border border-border bg-muted text-amber-500">
+                <Award className="size-6" aria-hidden="true" />
+              </span>
+              <div>
+                <p className="text-2xl font-semibold tabular-nums text-foreground">5th</p>
+                <p className="text-xs">Infer-a-thon 2026 final round</p>
+              </div>
+            </div>
+          </section>
         </aside>
         <div className="space-y-10 leading-relaxed text-muted-foreground">
           <section><h2 className="mb-3 text-2xl font-semibold text-foreground">The idea</h2><p>Eniloop brings coding agents and repeatable workflows into one workspace. A user can start with a task or GitHub issue, follow the agent’s progress, and review the resulting changes or pull request.</p></section>

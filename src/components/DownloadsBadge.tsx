@@ -69,13 +69,13 @@ export default function DownloadsBadge({
           ? `Lifetime downloads for ${name} on the VS Code Marketplace`
           : `Lifetime downloads for ${name}`
       }
-      className="badge-shimmer absolute right-3 top-3 z-10 flex items-center gap-1.5 overflow-hidden rounded-full bg-gradient-to-r from-amber-400 via-yellow-300 to-amber-500 px-3 py-1.5 text-sm font-bold text-zinc-900"
+      className="absolute right-4 top-4 z-10 flex items-center gap-1.5 overflow-hidden rounded-full border border-white/20 bg-black/45 px-2.5 py-1 text-xs font-medium text-white backdrop-blur-md transition-colors hover:bg-black/65 tabular-nums"
     >
       {total === null ? (
-        <span className="block h-4 w-16 animate-pulse rounded bg-amber-600/40" />
+        <span className="block h-4 w-12 animate-pulse rounded bg-white/30" />
       ) : (
         <>
-          <Download className="h-3.5 w-3.5" />
+          <Download className="h-3.5 w-3.5 text-amber-300" />
           {fmt.format(total)}
         </>
       )}
